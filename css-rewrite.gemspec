@@ -9,11 +9,11 @@ Gem::Specification.new do |s|
   s.homepage = 'http://github.com/camertron/css-rewrite'
 
   s.description = s.summary = 'Rewrite URLs in your 3rd-party CSS files using the asset pipeline.'
-
   s.platform = Gem::Platform::RUBY
   s.has_rdoc = true
 
-  s.add_dependency 'sprockets', '~> 3.0'
+  # Changed from '~> 3.0' to '>= 3.0' to allow Sprockets 4.x
+  s.add_dependency 'sprockets', '>= 3.0'
   s.add_dependency 'railties', '>= 4.0'
   s.add_dependency 'crass'
 
